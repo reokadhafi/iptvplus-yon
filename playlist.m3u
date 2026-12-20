@@ -1,5 +1,33 @@
 #EXTM3U
 ## FROM: indonesia.m3u
+#EXTINF:-1 group-title="INDONESIA" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/trans7.png?raw=true",TRANS7 1
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://video.detik.com/trans7-sec/smil:trans7.smil/playlist.m3u8?wowzatokenstarttime=0&wowzatokenendtime=1797740542171&wowzatokenhash=gfKKUujQO9tq3j6_KYrXSnAqfZ8AAppwDJ-zC4N_8lY%3D
+#EXTINF:-1 group-title="INDONESIA" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/trans7.png?raw=true",TRANS7 2
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://video.detik.com/trans7-sec/smil:trans7.smil/chunklist_w2028221883_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTc3NDA1NDIxNzEmd293emF0b2tlbmhhc2g9Z2ZLS1V1alFPOXRxM2o2X0tZclhTbkFxZlo4QUFwcHdESi16QzROXzhsWT0=.m3u8
+#EXTINF:-1 group-title="INDONESIA" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/transtv.png?raw=true",TRANSTV 1
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://video.detik.com/transtv-sec/smil:transtv.smil/playlist.m3u8?wowzatokenstarttime=0&wowzatokenendtime=1797740542176&wowzatokenhash=7JF0vUooAO0PrrNDSIv6btmjCc4qOrdneSeX83_tE00%3D
+#EXTINF:-1 group-title="INDONESIA" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/transtv.png?raw=true",TRANSTV 2
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://video.detik.com/transtv-sec/smil:transtv.smil/chunklist_w352713945_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTc3NDA1NDIxNzYmd293emF0b2tlbmhhc2g9N0pGMHZVb29BTzBQcnJORFNJdjZidG1qQ2M0cU9yZG5lU2VYODNfdEUwMD0=.m3u8
 #EXTINF:-1 group-title="INDONESIA" tvg-logo="https://github.com/reokadhafi/iptvplus-yon/blob/main/logo/metrotv.png?raw=true",METROTV 1
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -126,13 +154,6 @@ https://op-flashcon-digdayasd-1.dens.tv/h/h209/stream.m3u8?app_type=web&userid=l
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://op-flashcon-digdayasd-1.dens.tv/h/h209/S1/mnf.m3u8
-#EXTINF:-1 group-title="INDONESIA" tvg-logo="https://github.com/reokadhafi/iptvplus-yon/blob/main/logo/Jak_TV.png?raw=true",JAKTV 3
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://op-flashcon-digdayasd-1.dens.tv/h/h209/S2/mnf.m3u8
 #EXTINF:-1 group-title="INDONESIA" tvg-logo="https://github.com/reokadhafi/iptvplus-yon/blob/main/logo/Rodja_Tv.png?raw=true",RODJATV 1
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -153,22 +174,22 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h233/02.m3u8
 #EXTINF:-1 tvg-id="RCTI" group-title="Indonesia", RCTI
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi-avc1_600000=9-mp4a_96000=1.m3u8?hdnts=exp=1797750093~hmac=7344494e991c1f3e9ee35a3d0376f73770ea1a28923974e675bd24a416a76084
+https://poclive.rctiplus.id/rcti-sdi-avc1_600000=9-mp4a_96000=1.m3u8?hdnts=exp=1797775764~hmac=858d6f4a1a4c7b0145310a4a8c21d4f453447cb9df88b528fed5bf0d167fcf66
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Indonesia", MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi-avc1_600000=8-mp4a_96000=1.m3u8?hdnts=exp=1797750093~hmac=a8d5cc164d66fdb06e8644caa9501921f8cdbe18efadb5b315a59b8cb965e9a4
+https://poclive.rctiplus.id/mnctv-sdi-avc1_600000=8-mp4a_96000=1.m3u8?hdnts=exp=1797775764~hmac=af1520ab2992b5334f8132690c9f1c43d3ca33696340df5399d5c35a35b6c13e
 
 #EXTINF:-1 tvg-id="GTV" group-title="Indonesia", GTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi-avc1_600000=5-mp4a_96000=1.m3u8?hdnts=exp=1797750093~hmac=552a061652077ea4f3108e2fc97f82be12313f3256df06de4c411f51e1f151fd
+https://poclive.rctiplus.id/gtv-sdi-avc1_600000=5-mp4a_96000=1.m3u8?hdnts=exp=1797775767~hmac=bccf9695f428064266295c590373cb3d3d2b7ad7eea2fdb8bb45353f1ea42787
 
 #EXTINF:-1 tvg-id="INEWS" group-title="Indonesia", INEWS
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi-avc1_210000=9-mp4a_96000=1.m3u8?hdnts=exp=1797750093~hmac=c837eea68d3a64906316ef19bfc68bbbc8e6ff2b33429e11584e7b0e8cbbf4f4
+https://poclive.rctiplus.id/inews-sdi-avc1_600000=10-mp4a_96000=1.m3u8?hdnts=exp=1797775764~hmac=b84c57af45488f4358dfc4666fba5c690e174a5915ef3ecbe2411cc0d2b7f6a7
 
 ## FROM: premium.m3u
 #EXTINF:-1 group-title="PREMIUM",wedosports 1
@@ -199,6 +220,20 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h69/wedotv_big_stories.m3u8?app_type=w
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsa-wedobigdocs-ono/cb543e1e796c608f84cb3661cef045a7f9431fde1d6988693eb5518975d10724d4efa89da914ac30578f6680255f314120369809a11f11afce7ba83e357978738388c33b99c5476ee78a74736eac7f1d56e00d13c03d285aedc43644c531bc720053cf0c6d5d3dc4fd2af5340d98d5158a7a2195adc361277d4a3cce0b0ca7f941a6fce64346de7eb5b71b1e932b43b1815f9c861fba9dd55ac8429b24a712cb8fa589861780819130ff53e466536e480c98846addc84da6e5897d368e7417530c599482f9a1462892575006b7b0dbb364e65dc9862a866c32f5039742cb239e64b80ce8e05eb0bef4db475538adc8483e2ea4b8b49cb53136b375b5afe6df7a709cf704681d8c07b6232f2bdefcdb04bbc10098b22f80c61a7749d4870b9f98bc90a1bd82489529cfc6e4886701240f05069513a38a7de427dc75adbc604b2d5952e39e50ca9597533f60468a855fc4032996b1f8eb73ca3fb002327eaa09f0550163c2317f75e45f96f05e4dba56c101a85f813c14934bfdc24cbfc789a66eb3d2af62dc2d747d6572728f76194984c9d689d26633645f74d1a14c0c3b78d151e5e91b801d1c2de3edc4f2cc52775277471244a6e3e479959acf3a154d817a2874711c57bb05d529f03309386e984eecfd5c4bd24f610cf6b733586d6994e3b895c8839913fb2c858fb512070f744ff173092f65d6f6aa5cfe3344373a7e881d6b4eb8480b17b2db99abc9ce3e8eaf65ac39701d2c90a3400f5a04010c60ffbf5b976690f44ce9a49b09f3b8f7552fe31bac0e1792d5ae09d9fd91cb4a75fd895f0b689ad667883302f457ec69eff675cbbb41090c36231994d8b49eba6d1422a10669d48ae01a23eebb6784f8ae9ab5b4/166/1920x1080_5288800/index.m3u8
+#EXTINF:-1 group-title="PREMIUM",wedotvmovies 1
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://op-flashcon-digdayahd-1.dens.tv/h/h70/wedotv_movie.m3u8?app_type=web&userid=lite&chname=wedotvMovies
+#EXTINF:-1 group-title="PREMIUM",wedotvmovies 2
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://amg00735-amg00735c46-denstv-apac-7617.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedomoviesasia-denstvapac/cb7e3e1a7b766fdb9bca3f6cd6fb11a8880368d55631823f3daf07927f944b0d80b6f4cbb94acd2d21c055873d563c4e5879cb09c60150948724ec0e77241c64e3c6f62e85896f58e1c870493adb6a1f51910f10bf224a32f8f90a04800ab07b2e1afc463b0565c3ee5fbd6e29bde477f76339d7f48634290a0f0cc40244f5d306e1a0bc085ad969a9af1c56953145f7e1139f855ee29fd158995d8570e30094c4f68cd41082d28c36fb54b3795809242cd4d87dc39a10e1db993d3bc5262d104856bff9fd942d388853313b929af0bb6beb2e94e54fe36934c966f22bbf398956f049cd8d49a4bda9e0414e37b7c1557555d08fceb1fc3123af59f8ade7ce76728dcb4e082dad6adc32394af897ad2f83c705848b79f3de0e1a28d0ae569299c0e885d9b64d8c35f5d4fd9c001832096e179562b28864cd28de61daa0794d675857928a47cd90d85d295f15f4ea3bd71c0ba9daf9eab56900c96f0b4ae95d832c6f04c5326d43f134e99f4e07e34f318c333cef4125857fa6d64696a3d2e1745cdfbbfc46f66bd2ef76b89c03b97d035b17bdf6205a372217bcd5671d2046c150ead7c6e44a5342869acceed06c2b13360557339ef0eb02eae4af121c06d16c35747b0212a911c465e25a276a4dc513c7de6e1ee03d2d20f29a6529300a9fcca59897d3b82edf17e8c6f92d362b5c5ee74b6f4e6fc3a6b257fc354e0c1637ea346553ad385443e790f4bff5ea0cc78916cc52062f6ad0cd4d2f633174731ae9f702b265e5830d84c18636beec821c518032b73e1c97c6d97fecff84c6427de6c023226498dd33c07d39f81bdd3d8dc164cab5540b21662e22a19b46f32ddeb5fffc3e8820901571148f7fbe92f1b6a40f3c80aa4d363d1b502a4d7c1c5f64141ed11e6252c8fe4ecf53e2e45bac515d324d28b4e0216df623f381fe4f1a41b6a9caf1cd8063428806f0046cfed1bdc5dd5641b54c5aa70a632ebd4f1e6cf8a5a24df48b898acdc4de2744da0d5a8eec504f7ed42af1c352affd5d34c28888ecd47a9866ea6efbadb83ae130e0e6bd0deebfaebec337460e6506a9fea0b354faac1a49be4cde4f061188c5b1a732b589ea4730c175d4a82b22ee327756ccebdc01cb20b7af7909ef956654d03b6394b8b17652986af760017cf7cc9367749a9058dd1ecde7986528a33b5edc353930fc43abd2803e15a6d675275ee20c0b8905e1e9c94c5577d4ff452d38020110499c00731fa40628c23eb7f7e9a567308463dc59dfdefb7b09efc16ca56b771f24c32d66fb62acc894399a/66/1920x1080_6046040/index.m3u8
 
 ## FROM: trans.m3u
 #EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/trans7.png?raw=true" group-title="Indonesia" ,Trans7
