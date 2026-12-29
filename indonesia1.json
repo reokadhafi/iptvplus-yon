@@ -1,0 +1,42 @@
+{
+  "https://www.rctiplus.com/tv/rcti": {
+    "name": "RCTI",
+    "headers": {
+      "Referer": "https://www.rctiplus.com/",
+      "Origin": "https://www.rctiplus.com"
+    },
+    "forcePlay": true,
+    "blockMedia": false,
+    "preferAvc1Bitrate": true
+  },
+  "https://www.rctiplus.com/tv/mnctv": {
+    "name": "MNCTV",
+    "headers": {
+      "Referer": "https://www.rctiplus.com/",
+      "Origin": "https://www.rctiplus.com"
+    },
+    "forcePlay": true,
+    "blockMedia": false,
+    "preferAvc1Bitrate": true
+  },
+  "https://www.rctiplus.com/tv/gtv": {
+    "name": "GTV",
+    "headers": {
+      "Referer": "https://www.rctiplus.com/",
+      "Origin": "https://www.rctiplus.com"
+    },
+    "forcePlay": true,
+    "blockMedia": false,
+    "preferAvc1Bitrate": true
+  },
+  "https://www.rctiplus.com/tv/inews": {
+    "name": "INEWS",
+    "headers": {
+      "Referer": "https://www.rctiplus.com/",
+      "Origin": "https://www.rctiplus.com"
+    },
+    "forcePlay": true,
+    "blockMedia": false,
+    "preferAvc1Bitrate": true
+  }
+}

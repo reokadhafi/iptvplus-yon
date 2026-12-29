@@ -2,20 +2,26 @@
   "https://20.detik.com/live/trans-7": {
     "name": "TRANS7",
     "logo": "https://github.com/riotryulianto/iptv-playlists/blob/main/icons/trans7.png?raw=true",
+    "forcePlay": true,
+    "blockMedia": false,
     "headers": {
-      "Referer": "https://20.detik.com/"
+      "Referer": "https://20.detik.com/",
+      "Origin": "https://20.detik.com"
     }
   },
   "https://20.detik.com/live/trans-tv": {
     "name": "TRANSTV",
     "logo": "https://github.com/riotryulianto/iptv-playlists/blob/main/icons/transtv.png?raw=true",
+    "forcePlay": true,
+    "blockMedia": false,
     "headers": {
-      "Referer": "https://20.detik.com/"
+      "Referer": "https://20.detik.com/",
+      "Origin": "https://20.detik.com"
     }
   },
-  "https://www.dens.tv/tv-local/watch/8/antv": {
-    "name": "ANTV",
-    "logo": "https://github.com/reokadhafi/iptvplus-yon/blob/main/logo/antv.png?raw=true",
+  "https://www.dens.tv/tv-local/watch/148/garuda-tv": {
+    "name": "GarudaTV",
+    "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796786245_tvchannels_v1.jpg",
     "headers": {
       "Referer": "https://www.dens.tv/"
     }
@@ -69,9 +75,9 @@
       "Referer": "https://www.dens.tv/"
     }
   },
-  "https://www.dens.tv/tv-local/watch/118/tvri-sport": {
-    "name": "TVRI_SPORT",
-    "logo": "https://github.com/reokadhafi/iptvplus-yon/blob/main/logo/tvrisport.png?raw=true",
+  "https://www.dens.tv/tv-local/watch/145/tvri-world": {
+    "name": "TVRI_World",
+    "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1790063445_tvchannels_v1.jpg",
     "headers": {
       "Referer": "https://www.dens.tv/"
     }
@@ -93,6 +99,13 @@
   "https://www.dens.tv/tv-local/watch/21/rodjatv": {
     "name": "RODJATV",
     "logo": "https://github.com/reokadhafi/iptvplus-yon/blob/main/logo/Rodja_Tv.png?raw=true",
+    "headers": {
+      "Referer": "https://www.dens.tv/"
+    }
+  },
+  "https://www.dens.tv/tv-local/watch/138/nusantara-tv-ntv": {
+    "name": "Nusantara_TV",
+    "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1728448171_tvchannels_v1.jpg",
     "headers": {
       "Referer": "https://www.dens.tv/"
     }
