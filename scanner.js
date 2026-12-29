@@ -6,7 +6,7 @@ const GROUP = process.argv[2] || "indonesia";
 const CONFIG_PATH = path.resolve(`${GROUP}.json`);
 const OUTPUT_PATH = path.resolve(`${GROUP}.m3u`);
 
-const MAX_PARALLEL = Number(process.env.SCAN_CONCURRENCY || 2);
+const MAX_PARALLEL = Number(process.env.SCAN_CONCURRENCY || 1);
 const RETRIES = Number(process.env.SCAN_RETRIES || 1);
 const DEFAULT_UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
