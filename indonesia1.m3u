@@ -5,7 +5,7 @@
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/rcti-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798594865~hmac=9f81996e2267db4a3433d107b86c64e40957cc066b9a6c807f14e4b3df5407b0
+https://poclive.rctiplus.id/rcti-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798595670~hmac=aa158dce36cfe8f67b1ee0ae330537f1aa31fba0107c2cc9e8fead06ddbc71c4
 #EXTINF:-1 tvg-id="MNCTV" group-title="INDONESIA1",MNCTV (720p)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -19,11 +19,11 @@ https://poclive.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=ex
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8?hdnts=exp=1798595132~hmac=fcaa83bded9b1ff431593edba5193eced13240cc6586054ccd056769580a823a
+https://poclive.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8?hdnts=exp=1798595671~hmac=39c91223976ad0970a9cbc6b395f4509e1a9908d99505169a058ea577ce70b2b
 #EXTINF:-1 tvg-id="INEWS" group-title="INDONESIA1",INEWS (720p)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8?hdnts=exp=1798594865~hmac=f74f5414523a90b98d19985338f744984f7e1dcc0b64843c62ae65688253d78c
+https://poclive.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8?hdnts=exp=1798595660~hmac=c32aa9f95b64a754093bde7d4857c850f5ee7535ea34f3beb181c7b1d27264a0
