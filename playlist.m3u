@@ -146,22 +146,22 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h233/02.m3u8
 #EXTINF:-1 tvg-id="RCTI" group-title="Indonesia", RCTI
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi-avc1_210000=10-mp4a_96000=1.m3u8?hdnts=exp=1798544253~hmac=edf7440d21d8565b5c9e83853d02159416fd5c687817bde65d9788a41f572ef9
+https://poclive.rctiplus.id/rcti-sdi-avc1_210000=10-mp4a_96000=1.m3u8?hdnts=exp=1798587282~hmac=86c1423d5a9df25fe1e8eb89aa5b2cdb048e03bb3cc12bdf04219e22ba9394db
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Indonesia", MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi-avc1_600000=8-mp4a_96000=1.m3u8?hdnts=exp=1798544253~hmac=cd323487fd1f2957cc169dea9e624b1f0f3f22e362a76d4060fad5b7726cf753
+https://poclive.rctiplus.id/mnctv-sdi-avc1_210000=10-mp4a_96000=1.m3u8?hdnts=exp=1798587287~hmac=79d419af2fbf9fc95c6f72d3ca7cc178a3afef5c847baefe100956d9e3878155
 
 #EXTINF:-1 tvg-id="GTV" group-title="Indonesia", GTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi-avc1_600000=5-mp4a_96000=1.m3u8?hdnts=exp=1798544254~hmac=4de33f32b5a1c817e62c0ca49281b4a35c9706873bc1c96ffc4ad4f14256df59
+https://poclive.rctiplus.id/gtv-sdi-avc1_210000=3-mp4a_96000=1.m3u8?hdnts=exp=1798587282~hmac=63eca14f74c4ef5fdf9339b6d3cd8880f28196750a9f85a7c1f04b4e6adcff98
 
 #EXTINF:-1 tvg-id="INEWS" group-title="Indonesia", INEWS
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi-avc1_210000=9-mp4a_96000=1.m3u8?hdnts=exp=1798544253~hmac=f320151f800a22134ca13f99f7ac6c10725c1aa19fba0ee39aec9a06788f1764
+https://poclive.rctiplus.id/inews-sdi-avc1_210000=9-mp4a_96000=1.m3u8?hdnts=exp=1798587282~hmac=50176a9e679c57a21a07abec032edee991bd395ba7af44dd446f55f8494a5fa3
 
 ## FROM: premium.m3u
 #EXTINF:-1 group-title="PREMIUM",wedosports 1
