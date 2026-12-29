@@ -37,7 +37,7 @@ jobs:
       - name: Scan Premium (scanner.js)
         run: npm run scan:premium
 
-      - name: Scan Indonesia1 (indonesia1.js)
+      - name: Scan Indonesia1 (scanner.js)
         run: npm run scan:indonesia1
 
       # -------- MERGE --------
