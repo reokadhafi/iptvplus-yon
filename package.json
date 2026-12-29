@@ -4,7 +4,7 @@
   "scripts": {
     "scan:indonesia": "node scanner.js indonesia",
     "scan:premium": "node scanner.js premium",
-    "scan:indonesia1": "node indonesia1.js"
+    "scan:indonesia1": "node scanner.js indonesia1"
   },
   "dependencies": {
     "playwright": "^1.42.0"
