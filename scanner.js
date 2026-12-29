@@ -134,10 +134,13 @@ async function scanOne(context, item, groupName) {
     });
 
     try {
-      if (referer) {
-        await page.setExtraHTTPHeaders({ referer });
+      if (attempt > 0) {
+        await new Promise((r) => setTimeout(r, 3000 * attempt));
       }
-      await page.goto(item.url, { waitUntil: "domcontentloaded", timeout: 40000 });
+      if (referer) {
+        await page.setExtraHTTPHeaders({ Referer: referer });
+      }
+      await page.goto(item.url, { waitUntil: "domcontentloaded", timeout: 25000 });
       await page.waitForTimeout(forcePlay ? 8000 : 9000);
 
       if (forcePlay) {
