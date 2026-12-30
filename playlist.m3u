@@ -1,5 +1,19 @@
 #EXTM3U
 ## FROM: indonesia.m3u
+#EXTINF:-1 tvg-id="TRANS7" group-title="INDONESIA" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/trans7.png?raw=true",TRANS7 (720p)
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://video.detik.com/trans7-sec/smil:trans7.smil/chunklist_w1022862090_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTg2Mzk1NTQ2NTYmd293emF0b2tlbmhhc2g9WTB5UUN5aHdnUXZ6c1lwb0Y4ZDc5emg5aTdwd1hid0VYdUkweTl1R0FGZz0=.m3u8
+#EXTINF:-1 tvg-id="TRANSTV" group-title="INDONESIA" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/transtv.png?raw=true",TRANSTV (720p)
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://video.detik.com/transtv-sec/smil:transtv.smil/chunklist_w726676210_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTg2Mzk1NzY4MzUmd293emF0b2tlbmhhc2g9dlVjUGY1NFQ2bWR3M19McThwb2NxME1abmhMWnBLQUR0NmN2bGpXQXJJND0=.m3u8
 #EXTINF:-1 tvg-id="GarudaTV" group-title="INDONESIA" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796786245_tvchannels_v1.jpg",GarudaTV (480p)
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -99,28 +113,28 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h37/01.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/rcti-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798644928~hmac=a6f63a842ccc2773ddf3d3ea6059ce0fae1f2c23b0aeabb17fe9521504d51cd4
+https://poclive.rctiplus.id/rcti-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798674939~hmac=d8522d32e3cdfb8189c216e809febf9031b903b5cffc64da7b9dda61cadf623f
 #EXTINF:-1 tvg-id="MNCTV" group-title="INDONESIA1",MNCTV (720p)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798644950~hmac=20e120f79bcd863c9eb3fc91789091152aee0bc2e07e4a482ba61904943cd550
+https://poclive.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798674418~hmac=e6b0fc4b0999261e4dd26d10c67486d3f9c606515de50740ea4d1cb98a2d3184
 #EXTINF:-1 tvg-id="GTV" group-title="INDONESIA1",GTV (720p)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8?hdnts=exp=1798644972~hmac=4e5b43fea104f8df79e70a22d65bab01bc6a9d7b078b5474ccf8b152bf9c85a4
+https://poclive.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8?hdnts=exp=1798674983~hmac=00b3e604ea4b52f758f9fda307f7c6fbf57af7a656fc36ba661b316988ead6c6
 #EXTINF:-1 tvg-id="INEWS" group-title="INDONESIA1",INEWS (720p)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8?hdnts=exp=1798644773~hmac=50331b4f3ff2a839749d6b79c627ca1323c0f17c7cf579abb5dcddca1491a463
+https://poclive.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8?hdnts=exp=1798675005~hmac=2e67bae76c42b1b5c4f9ca23c596dd6452ffbc3f4938ba7031c8e37f629a6a97
 
 ## FROM: premium.m3u
 #EXTINF:-1 tvg-id="golden-eagle-cartoon" group-title="PREMIUM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796789736_tvchannels_v1.jpg",golden-eagle-cartoon (BEST)
