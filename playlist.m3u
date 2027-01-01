@@ -99,28 +99,28 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h37/01.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/rcti-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798850788~hmac=e20f9112fb3e7e6ab3138ca7414c682074a5eaf57f1b2e31ee7d76538a0a1e13
+https://poclive.rctiplus.id/rcti-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798882068~hmac=6c793e95c73e37617d1b7b65e14b4cb6150b0b4c7ab4365f95875eb1b5831d63
 #EXTINF:-1 tvg-id="MNCTV" group-title="INDONESIA1",MNCTV (720p)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798850809~hmac=2bb804967e25ea9784d114226c15a3333dc19529b006ed5e0e0b0a2834d9a5b4
+https://poclive.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8?hdnts=exp=1798856911~hmac=90701493319b8a228625fa8caf9f963fd605bd6a56c9847e439e23136caf17de
 #EXTINF:-1 tvg-id="GTV" group-title="INDONESIA1",GTV (720p)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8?hdnts=exp=1798850832~hmac=670e0e769bdc5af2788a3460b3cd0c9026fc78fbe0f1ca5e6e89c005aae1e70a
+https://poclive.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8?hdnts=exp=1798882112~hmac=1f3414f3b280300487c8b169aa3ec6534d79d231a9c30e7fbfbffedab64f02e9
 #EXTINF:-1 tvg-id="INEWS" group-title="INDONESIA1",INEWS (720p)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://poclive.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8?hdnts=exp=1798850854~hmac=120f677c58cde7d2485527dcbb75f9f938ef830fe8e30101278179cda0e9894a
+https://poclive.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8?hdnts=exp=1798882133~hmac=39f3ba8804973932e54e511a1971574846d7e386f12cbc0f2d4a6e363d04265a
 
 ## FROM: premium.m3u
 #EXTINF:-1 tvg-id="golden-eagle-cartoon" group-title="PREMIUM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796789736_tvchannels_v1.jpg",golden-eagle-cartoon (BEST)
